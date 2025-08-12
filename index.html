@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural de Recados ✨</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Comic+Sans+MS">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-image: url('https://web.archive.org/web/20091027040711/http://geocities.com/EnchantedForest/Glade/1233/back17.gif');
+            background-repeat: repeat;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="header">
+            <h1>✦ Mural de Recados ✦</h1>
+            <marquee behavior="scroll" direction="left" scrollamount="5">✦ Bem-vindo ao meu mural de recados! Deixe sua mensagem! ✦</marquee>
+        </div>
+        
+        <div id="content">
+            <div id="sidebar">
+                <div class="widget">
+                    <h3>Adicionar Recado</h3>
+                    <form id="form-recado">
+                        <input type="text" id="autor" placeholder="Seu nome" required>
+                        <textarea id="mensagem" placeholder="Sua mensagem..." required></textarea>
+                        <button type="submit">Enviar Recado ✉️</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div id="main-content">
+                <button id="ordenar-btn">🔀 Ordenar por Autor</button>
+                <div id="mural-container"></div>
+            </div>
+        </div>
+        
+        <div id="footer">
+            <p>© 2000-2025 | Meu Mural de Recados</p>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

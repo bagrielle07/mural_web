@@ -1,0 +1,196 @@
+
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #000;
+    background-color: #ffccff;
+}
+
+#container {
+    width: 800px;
+    margin: 0 auto;
+    border: 3px solid #ff00ff;
+    background-color: #fff;
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+#header {
+    background-color: #00ccff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px dotted #ff00ff;
+}
+
+h1 {
+    color: #ff0066;
+    text-shadow: 2px 2px 0 #ffff00;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+marquee {
+    color: #ffff00;
+    background-color: #ff0066;
+    padding: 5px;
+    font-weight: bold;
+}
+
+#content {
+    display: flex;
+}
+
+#sidebar {
+    width: 200px;
+    background-color: #ccffff;
+    padding: 10px;
+    border-right: 3px dashed #00ccff;
+}
+
+.widget {
+    margin-bottom: 20px;
+    background-color: #fff;
+    padding: 10px;
+    border: 2px solid #ff00ff;
+    border-radius: 10px;
+}
+
+.widget h3 {
+    color: #ff00ff;
+    border-bottom: 1px dotted #00ccff;
+    padding-bottom: 5px;
+}
+
+#form-recado input,
+#form-recado textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 2px solid #00ccff;
+    border-radius: 5px;
+    font-family: 'Comic Sans MS', cursive;
+}
+
+#form-recado textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+#form-recado button {
+    background-color: #ffff00;
+    color: #ff0066;
+    border: 2px solid #ff0066;
+    padding: 8px 15px;
+    font-family: 'Comic Sans MS', cursive;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+#form-recado button:hover {
+    background-color: #ff0066;
+    color: #ffff00;
+}
+
+#main-content {
+    flex: 1;
+    padding: 15px;
+}
+
+#ordenar-btn {
+    background-color: #ffff00;
+    color: #ff0066;
+    border: 2px solid #ff0066;
+    padding: 8px 15px;
+    font-family: 'Comic Sans MS', cursive;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+#ordenar-btn:hover {
+    background-color: #ff0066;
+    color: #ffff00;
+}
+
+.recado {
+    background-color: #f0f0f0;
+    border: 2px solid #00ccff;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 0 15px 15px 15px;
+    position: relative;
+}
+
+.recado::before {
+    content: "✉";
+    position: absolute;
+    left: -25px;
+    top: -15px;
+    font-size: 30px;
+    color: #ff00ff;
+}
+
+.recado-autor {
+    color: #ff0066;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.recado-mensagem {
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.recado-data {
+    color: #00ccff;
+    font-size: 12px;
+    text-align: right;
+}
+
+#footer {
+    background-color: #00ccff;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+    color: #fff;
+    border-top: 5px dotted #ff00ff;
+}
+
+.construction {
+    float: right;
+}
+
+
+.blink {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+
+.success-message {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #ccffcc;
+    border: 2px solid #00aa00;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+    animation: slideIn 0.5s, fadeOut 0.5s 2.5s forwards;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
